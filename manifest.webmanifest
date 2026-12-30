@@ -1,0 +1,39 @@
+{
+  "id": "/Weighing-Dilution/",
+  "name": "秤量＆希釈計算機",
+  "short_name": "秤量＆希釈",
+  "description": "試薬の秤量・希釈・共存成分の補正を計算する、試薬調製の計算機。分子量の辞書つき。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#eef2f7",
+  "theme_color": "#eef2f7",
+  "categories": [
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "images/app/192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/app/512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "images/app/round.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
